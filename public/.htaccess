@@ -1,0 +1,6 @@
+# Send every request that is not a real file/folder to index.php
+# (so the clean URLs like /products work on Apache).
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [QSA,L]

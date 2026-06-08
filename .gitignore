@@ -1,0 +1,12 @@
+# Environment / local config
+.env
+
+# PHP
+/vendor/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
